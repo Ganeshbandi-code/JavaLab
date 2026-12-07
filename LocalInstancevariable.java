@@ -1,6 +1,6 @@
 class LocalInstancevariable
 {
-  String name="mahesh";
+  String name="mahesh"; // Instance variable that appeares to , methods 
   void Display()
   {
     int salary=50000;
